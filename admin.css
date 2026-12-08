@@ -1,0 +1,41 @@
+/* Admin panel */
+body.admin{display:grid;grid-template-columns:250px 1fr;min-height:100vh;background:#f4f7f5}
+.sidebar{background:var(--deep);color:#fff;padding:24px 18px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+.sidebar .brand{margin-bottom:28px;padding:0 8px}
+.sb-label{color:#8fb0a4;font-weight:600;padding:0 8px;margin-bottom:8px}
+.sidebar nav{display:grid;gap:4px}
+.sidebar nav a{padding:10px 12px;border-radius:9px;font-weight:600;color:#c5dad2}
+.sidebar nav a:hover{background:#ffffff14;color:#fff}
+.sidebar nav a.on{background:var(--gold);color:var(--deep)}
+.sb-foot{margin-top:auto;display:grid;gap:16px;font-size:.88rem;color:#c5dad2}
+.sb-foot a:hover{color:#fff;text-decoration:underline}
+.me{display:flex;gap:10px;align-items:center;padding-top:16px;border-top:1px solid #ffffff22}
+.me .avatar{background:var(--gold);color:var(--deep)}
+.admin-main{padding:34px 40px 60px;min-width:0}
+.admin-main>header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.admin-main h1{font-size:2rem;margin:0}
+.admin-main h2{font-size:1.15rem}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;margin-bottom:20px}
+.bars{display:grid;gap:14px}
+.bar-row .top{display:flex;justify-content:space-between;font-weight:600;font-size:.9rem;margin-bottom:5px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.toolbar .input,.toolbar select{width:auto;min-width:160px}
+.toolbar .grow{flex:1;min-width:220px}
+.form-panel{max-width:820px}
+.inline{display:inline}
+
+/* staff sign-in */
+body.admin-login{display:grid;place-items:center;min-height:100vh;background:var(--deep);background-image:radial-gradient(circle at 15% 10%,#14604b 0,transparent 40%),radial-gradient(circle at 90% 90%,#0f4d3d 0,transparent 40%);padding:20px}
+.login-card{background:#fff;border-radius:18px;padding:38px;width:min(430px,100%);box-shadow:0 30px 60px #0006}
+.login-card .brand{color:var(--deep);margin-bottom:22px}
+.login-card .brand-mark::after{border-color:#fff}
+.login-card .tag{display:inline-block;background:var(--gold-soft);color:#7a5600;font-weight:700;font-size:.8rem;padding:3px 10px;border-radius:99px;margin-bottom:10px}
+.back{display:block;text-align:center;margin-top:18px;color:#c5dad2;font-size:.9rem}
+
+@media(max-width:900px){
+  body.admin{grid-template-columns:1fr}
+  .sidebar{position:static;height:auto;flex-direction:column;padding:14px}
+  .sidebar nav{grid-auto-flow:column;overflow-x:auto}.sidebar nav a{white-space:nowrap}
+  .sb-label,.sb-foot a[target]{display:none}.sb-foot{margin-top:12px}
+  .admin-main{padding:22px 16px 50px}.two{grid-template-columns:1fr}
+}
